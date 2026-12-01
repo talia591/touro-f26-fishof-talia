@@ -495,3 +495,24 @@ body>header nav {
 .cart-summary a:first-of-type:hover {
   transform: translateY(-4px);
 }
+
+@keyframes confirmationWiggle {
+
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-2deg);
+  }
+
+  75% {
+    transform: rotate(2deg);
+  }
+}
+
+.confirmation-page main section {
+  animation-name: confirmationWiggle;
+  animation-duration: 0.7s;
+}
