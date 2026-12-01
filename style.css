@@ -486,3 +486,12 @@ body>header nav {
 .page main a[href="products.html"]:hover {
   background-color: #ad124b;
 }
+
+/* Continue shopping: lift slightly on hover */
+.cart-summary a:first-of-type {
+  transition: transform 0.3s;
+}
+
+.cart-summary a:first-of-type:hover {
+  transform: translateY(-4px);
+}
