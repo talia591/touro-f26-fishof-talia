@@ -477,3 +477,12 @@ body>header nav {
 .product-grid article {
   overflow: hidden;
 }
+
+/* Shop Now: smoothly darken the button on hover */
+.page main a[href="products.html"] {
+  transition: background-color 0.3s ease;
+}
+
+.page main a[href="products.html"]:hover {
+  background-color: #ad124b;
+}
