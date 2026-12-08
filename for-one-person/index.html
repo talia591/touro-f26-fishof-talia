@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adoption & Foster Care Profiles</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main>
+      <header class="intro">
+        <p class="eyebrow">Adoption &amp; foster care</p>
+        <h1>Find profiles near you</h1>
+        <p>Enter your ZIP code to start browsing.</p>
+
+        <form action="#profiles">
+          <div class="field">
+            <label for="zip">ZIP code</label>
+            <input id="zip" type="text" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required
+              placeholder="e.g. 08701">
+          </div>
+          <button type="submit">Browse profiles</button>
+        </form>
+      </header>
+
+      <section id="profiles" tabindex="-1" aria-labelledby="profiles-title">
+        <h2 id="profiles-title">Browse profiles</h2>
+        <p>Get to know each child’s interests and see who’s listed with a sibling.</p>
+
+        <div class="profile-grid">
+          <article class="card">
+            <img src="leo.webp" alt="Leo smiling in a school-style portrait">
+            <div class="card-body">
+              <p class="tag">Adoption</p>
+              <h3>Leo</h3>
+              <p>Age 8 · Individual profile</p>
+              <p><strong>Favorite activity:</strong> Building LEGO spaceships.</p>
+              <a class="button" href="#confirmation" aria-label="Send Request for Leo">Send Request</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="sam-and-eli.webp" alt="Sam and Eli smiling together in a backyard">
+            <div class="card-body">
+              <p class="tag">Adoption</p>
+              <h3>Sam &amp; Eli</h3>
+              <p>Ages 7 and 10 · Sibling pair</p>
+              <p><strong>Favorite activities:</strong> Sam loves drawing comics, and Eli loves playing soccer.</p>
+              <a class="button" href="#confirmation" aria-label="Send Request for Sam and Eli">Send Request</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="noah.webp" alt="Noah smiling outdoors in soft daylight">
+            <div class="card-body">
+              <p class="tag">Foster care</p>
+              <h3>Noah</h3>
+              <p>Age 11 · Individual profile</p>
+              <p><strong>Favorite activity:</strong> Baking chocolate chip cookies.</p>
+              <a class="button" href="#confirmation" aria-label="Send Request for Noah">Send Request</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="ari.webp" alt="Ari smiling against a simple backdrop">
+            <div class="card-body">
+              <p class="tag">Foster care</p>
+              <h3>Ari</h3>
+              <p>Age 9 · Individual profile</p>
+              <p><strong>Favorite activity:</strong> Making comic books.</p>
+              <a class="button" href="#confirmation" aria-label="Send Request for Ari">Send Request</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="confirmation" tabindex="-1" aria-labelledby="confirmation-title">
+        <h2 id="confirmation-title">Thank you! Your request has been received.</h2>
+        <p>The child’s social worker will review your request. If it looks like a possible match, they’ll follow up at
+          the email address on your account.</p>
+        <a class="button" href="#profiles">Back to profiles</a>
+      </section>
+    </main>
+  </body>
+
+</html>

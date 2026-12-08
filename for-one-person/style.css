@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #203631;
+  background: #f8f6f0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  width: min(100% - 2rem, 60rem);
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.intro,
+#confirmation {
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border-radius: 1.25rem;
+  background: #e3efe8;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+.eyebrow {
+  margin-top: 0;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+form {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+}
+
+label {
+  font-weight: 700;
+}
+
+input,
+button,
+.button {
+  font: inherit;
+  border-radius: 0.5rem;
+  padding: 0.65rem 1rem;
+}
+
+input {
+  width: 10rem;
+  border: 1px solid #506b60;
+}
+
+button,
+.button {
+  display: inline-block;
+  border: 1px solid transparent;
+  background: #235b4b;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+  background: #174437;
+}
+
+:focus-visible {
+  outline: 3px solid #88401f;
+  outline-offset: 4px;
+}
+
+#profiles,
+#confirmation {
+  margin-top: 2rem;
+  scroll-margin-top: 1rem;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #d2ded5;
+  border-radius: 1rem;
+  background: white;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 35%;
+  background: #e9eee8;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  padding: 1.25rem;
+}
+
+.card-body p {
+  margin: 0.4rem 0;
+}
+
+.card-body .tag {
+  margin: 0 0 0.65rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 2rem;
+  background: #e3efe8;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.card-body .button {
+  margin-top: auto;
+}
+
+.card-body p:last-of-type {
+  margin-bottom: 1rem;
+}
+
+#confirmation {
+  display: none;
+}
+
+#confirmation:target {
+  display: block;
+  animation: appear 0.35s ease-out;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  input,
+  #confirmation .button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #confirmation:target {
+    animation: none;
+  }
+}
